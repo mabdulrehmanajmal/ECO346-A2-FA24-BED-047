@@ -1,80 +1,64 @@
-ECO346-A2-FA24-BED-047
+# ECO346-A2-FA24-BED-047
 
-ECO346 Assignment 2 – Data Visualization Techniques for Economists
+## ECO346 Assignment 2 – Data Visualization Techniques for Economists
 
-University: COMSATS University Islamabad, Lahore Campus
-Semester: Fall 2026
-Course: ECO346 – Data Visualization Techniques for Economists
-Student Registration: FA24-BED-047
+**University:** COMSATS University Islamabad, Lahore Campus  
+**Semester:** Fall 2026  
+**Course:** ECO346 – Data Visualization Techniques for Economists  
+**Student Registration:** FA24-BED-047
 
-Assigned Countries
+## Assigned Countries
 
-Thailand (THA) – Focus country
+- Thailand (THA) – Focus Country
+- Ireland (IRL)
+- Zimbabwe (ZWE)
+- Algeria (DZA)
+- Cambodia (KHM)
+- Pakistan (PAK) – Common Benchmark
 
-Ireland (IRL)
+## Project Structure
 
-Zimbabwe (ZWE)
+- `code/` – Python Jupyter Notebook containing the analysis.
+- `figures/` – Seven SVG visualizations generated for the assignment.
+- `correlation_matrix.csv` – Indicator correlation results.
+- `country_scores.csv` – Country indicator scores.
+- `doubling_years.csv` – GDP doubling-year results.
+- `my_country_rankings.csv` – Country rankings.
+- `sigma_convergence.csv` – Sigma convergence results.
+- `README.md` – Project documentation.
 
-Algeria (DZA)
+## Data Sources
 
-Cambodia (KHM)
+The analysis uses datasets from the course GitHub repository:
 
-Pakistan (PAK) – Common benchmark
+- World Development Indicators (WDI)
+- Countries dataset
+- Maddison Project Database 2023
 
-Project Structure
+## Tools and Libraries
 
-code/ – Python Jupyter Notebook containing the analysis.
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SciPy
+- Statsmodels
 
-figures/ – Seven SVG visualizations generated for the assignment.
+## How to Run
 
-correlation_matrix.csv – Indicator correlation results.
+1. Open `code/ECO346_Assignment2.ipynb` in Jupyter Notebook.
+2. Ensure the required Python libraries are installed.
+3. Run all notebook cells in order.
+4. The notebook reads datasets directly from the course GitHub repository.
 
-country_scores.csv – Country indicator scores.
+## Visualizations
 
-doubling_years.csv – GDP doubling-year results.
+All seven generated figures are available in the `figures/` folder in SVG format.
 
-my_country_rankings.csv – Country rankings.
+## Assignment Submission
 
-sigma_convergence.csv – Sigma convergence results.
-
-Data Sources
-
-The analysis uses the following datasets from the course GitHub repository:
-
-World Development Indicators (WDI)
-
-Countries dataset
-
-Maddison Project Database 2023
-
-Tools and Libraries
-
-Python
-
-Jupyter Notebook
-
-Pandas
-
-NumPy
-
-Matplotlib
-
-Seaborn
-
-SciPy
-
-Statsmodels
-
-How to Run
-
-Open code/ECO346_Assignment2.ipynb in Jupyter Notebook.
-
-Ensure the required Python libraries are installed.
-
-Run the notebook cells in order.
-
-The notebook reads the datasets directly from the course GitHub repository.
-
-Visualizations
-
-All generated figures are available in the figures/ folder in SVG format.
+**Repository:** ECO346-A2-FA24-BED-047  
+**Course:** ECO346  
+**Semester:** Fall 2026
